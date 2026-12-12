@@ -1,0 +1,91 @@
+{
+  "slideParser": {
+    "input": "---\ntheme: dark-obsidian\naspect: 16:9\n---\n# QUANTUMMESH\nDistributed AI Compute\n<!-- note: Open with high energy. Pause 3s after title. -->\n---\n<!-- _class: split -->\n## The Problem\n- GPU shortages\n- High cloud costs\n::: column\n## Our Solution\n- P2P edge mesh\n- 10x cost reduction",
+    "expected": {
+      "metadata": {
+        "theme": "dark-obsidian",
+        "aspect": "16:9"
+      },
+      "slides": [
+        {
+          "id": "slide-1",
+          "index": 0,
+          "notes": "Open with high energy. Pause 3s after title.",
+          "directives": {},
+          "blocks": [
+            {
+              "type": "heading",
+              "level": 1,
+              "text": "QUANTUMMESH",
+              "column": 0
+            },
+            {
+              "type": "paragraph",
+              "text": "Distributed AI Compute",
+              "column": 0
+            }
+          ]
+        },
+        {
+          "id": "slide-2",
+          "index": 1,
+          "notes": "",
+          "directives": {
+            "class": "split"
+          },
+          "blocks": [
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The Problem",
+              "column": 0
+            },
+            {
+              "type": "list",
+              "items": [
+                "GPU shortages",
+                "High cloud costs"
+              ],
+              "column": 0
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Our Solution",
+              "column": 1
+            },
+            {
+              "type": "list",
+              "items": [
+                "P2P edge mesh",
+                "10x cost reduction"
+              ],
+              "column": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "apca": {
+    "textColor": "#FFFFFF",
+    "backgroundColor": "#1E293B",
+    "expected": 107.57
+  },
+  "pacing": {
+    "wordCounts": [30, 120, 90],
+    "totalSeconds": 600,
+    "expectedDurations": [75, 300, 225],
+    "elapsedSeconds": 90,
+    "plannedSeconds": 75,
+    "expectedVarianceSeconds": 15,
+    "expectedRating": "SLOW"
+  },
+  "poll": {
+    "optionCount": 4,
+    "votes": [0, 0, 2, 0, 1],
+    "expectedCounts": [3, 1, 1, 0],
+    "expectedPercentages": [60, 20, 20, 0],
+    "expectedMargin": 40
+  }
+}
